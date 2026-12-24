@@ -1,23 +1,23 @@
 {
   "Name": "SwissDeck",
   "Description": "Standardfunktioner för Windows: mediespelare, volym, öppna, mikrofon och skärmbild.",
-  "com.captaincooklp.essentials.media": {
+  "io.github.captaincooklp.swissdeck.media": {
     "Name": "Mediespelare",
     "Tooltip": "Play/paus med omslag och titel, nästa, föregående eller stopp."
   },
-  "com.captaincooklp.essentials.volume": {
+  "io.github.captaincooklp.swissdeck.volume": {
     "Name": "Volym",
     "Tooltip": "Knapp: höj, sänk eller ljud av. Vred: vrid ändrar volymen, tryck växlar ljud av."
   },
-  "com.captaincooklp.essentials.open": {
+  "io.github.captaincooklp.swissdeck.open": {
     "Name": "Öppna",
     "Tooltip": "Öppnar program, filer, mappar och webbplatser. Program och mappar kan också stängas."
   },
-  "com.captaincooklp.essentials.microphone": {
+  "io.github.captaincooklp.swissdeck.microphone": {
     "Name": "Mikrofon",
     "Tooltip": "Stänger av mikrofonen för alla program och visar status i färg."
   },
-  "com.captaincooklp.essentials.screenshot": {
+  "io.github.captaincooklp.swissdeck.screenshot": {
     "Name": "Skärmbild",
     "Tooltip": "Tar en bild av skärmen, ett fönster eller ett område."
   }

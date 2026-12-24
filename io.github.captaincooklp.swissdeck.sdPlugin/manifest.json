@@ -1,9 +1,9 @@
 {
   "Name": "SwissDeck",
-  "Version": "0.3.0.0",
+  "Version": "0.4.0.0",
   "Author": "CaptainCookLP",
   "Description": "Standardfunktionen für Windows: Media Player, Lautstärke, Öffnen, Mikrofon und Screenshot.",
-  "UUID": "com.captaincooklp.essentials",
+  "UUID": "io.github.captaincooklp.swissdeck",
   "Icon": "icons/plugin",
   "Category": "SwissDeck",
   "CategoryIcon": "icons/plugin",
@@ -21,7 +21,7 @@
   ],
   "Actions": [
     {
-      "UUID": "com.captaincooklp.essentials.media",
+      "UUID": "io.github.captaincooklp.swissdeck.media",
       "Name": "Media Player",
       "Tooltip": "Play/Pause mit Cover und Titel, Vor, Zurück oder Stopp.",
       "Icon": "icons/media",
@@ -36,7 +36,7 @@
       ]
     },
     {
-      "UUID": "com.captaincooklp.essentials.volume",
+      "UUID": "io.github.captaincooklp.swissdeck.volume",
       "Name": "Lautstärke",
       "Tooltip": "Taste: lauter, leiser oder stumm. Drehregler: Drehen ändert die Lautstärke, Drücken schaltet stumm.",
       "Icon": "icons/volume",
@@ -60,7 +60,7 @@
       }
     },
     {
-      "UUID": "com.captaincooklp.essentials.open",
+      "UUID": "io.github.captaincooklp.swissdeck.open",
       "Name": "Öffnen",
       "Tooltip": "Öffnet Programme, Dateien, Ordner und Webseiten. Programme und Ordner lassen sich auch schließen.",
       "Icon": "icons/open",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "UUID": "com.captaincooklp.essentials.microphone",
+      "UUID": "io.github.captaincooklp.swissdeck.microphone",
       "Name": "Mikrofon",
       "Tooltip": "Schaltet das Mikrofon für alle Programme stumm und zeigt den Status in Farbe.",
       "Icon": "icons/microphone",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "UUID": "com.captaincooklp.essentials.screenshot",
+      "UUID": "io.github.captaincooklp.swissdeck.screenshot",
       "Name": "Screenshot",
       "Tooltip": "Nimmt Bildschirm, Fenster oder einen Bereich auf.",
       "Icon": "icons/screenshot",
