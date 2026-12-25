@@ -1,6 +1,6 @@
 {
   "Name": "SwissDeck",
-  "Version": "0.4.0.0",
+  "Version": "0.4.1.0",
   "Author": "CaptainCookLP",
   "Description": "Standardfunktionen für Windows: Media Player, Lautstärke, Öffnen, Mikrofon und Screenshot.",
   "UUID": "io.github.captaincooklp.swissdeck",
@@ -62,7 +62,7 @@
     {
       "UUID": "io.github.captaincooklp.swissdeck.open",
       "Name": "Öffnen",
-      "Tooltip": "Öffnet Programme, Dateien, Ordner und Webseiten. Programme und Ordner lassen sich auch schließen.",
+      "Tooltip": "Öffnet Programme, Dateien, Ordner und Webseiten und führt Befehle aus. Programme und Ordner lassen sich auch schließen.",
       "Icon": "icons/open",
       "Controllers": [
         "Keypad"
